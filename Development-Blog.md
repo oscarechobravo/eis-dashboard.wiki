@@ -2,4 +2,4 @@ Passing on knowledge to the next developer is vital for this project. All docume
 
 ## Blog Entries
 
-- 15/09/17 - [*Front-end Initial Work and Next Steps*](https://github.com/oscarechobravo/eis-dashboard/wiki/DB-15-9-17) - by [rossnewby](https://github.com/rossnewby)
+- 15/09/17 - [**Front-end Initial Work and Next Steps**](https://github.com/oscarechobravo/eis-dashboard/wiki/DB-15-9-17) - by [rossnewby](https://github.com/rossnewby)
