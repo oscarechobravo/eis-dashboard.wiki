@@ -19,3 +19,5 @@
 [Node-RED Documentation](https://nodered.org/docs/)
 
 [Node-RED Tutorials](http://noderedguide.com/)
+
+---
